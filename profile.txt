@@ -46,7 +46,7 @@ Using CICIDS2017, I evaluate **Logistic Regression, Random Forest, XGBoost, and 
 
 The research demonstrates how models that achieve near-perfect performance under conventional random splits can experience severe degradation under distribution shift, highlighting the difference between benchmark performance and realistic deployment robustness.
 
-The paper is currently being completed. Preprint available at: https://zenodo.org/records/25793656
+Preprint: https://zenodo.org/records/25793656
 
 **Independent Research · Experimental Design · Machine Learning · Network Security · Data Analysis**
 
