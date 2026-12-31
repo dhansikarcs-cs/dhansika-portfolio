@@ -16,13 +16,13 @@ My primary technical interests are **artificial intelligence, machine learning, 
 
 I like taking a question or problem, understanding its constraints, designing a system around it, and testing whether the idea actually works.
 
-## SENTINEL
+## Sentinel Psytech
 
 ### AI · Physiological Signals · Mental Healthcare · Systems
 
-[View Sentinel on GitHub](https://github.com/dhansikarcs-cs/sentinel-mental-health)
+[Website](https://sentinelpsytech.com/login)
 
-Sentinel is an AI-powered mental-health technology platform I am developing as a broader clinical-support system rather than simply an AI application.
+Sentinel Psytech is an AI-powered mental-health technology platform I am developing as a broader clinical-support system rather than simply an AI application. Trademark filed.
 
 The system combines software-based analysis and workflows with connections to physiological signals. It brings together journal and emotional analysis, clinician-oriented triage and risk signals, structured workflows, explainable analysis, privacy-conscious data handling, security considerations, and a developing hardware layer for physiological sensing.
 
@@ -46,7 +46,7 @@ Using CICIDS2017, I evaluate **Logistic Regression, Random Forest, XGBoost, and 
 
 The research demonstrates how models that achieve near-perfect performance under conventional random splits can experience severe degradation under distribution shift, highlighting the difference between benchmark performance and realistic deployment robustness.
 
-The paper is currently being completed.
+The paper is currently being completed. Preprint available at: https://zenodo.org/records/25793656
 
 **Independent Research · Experimental Design · Machine Learning · Network Security · Data Analysis**
 
@@ -124,13 +124,13 @@ The project also gave me an opportunity to explore the intersection of **AI, edu
 
 ### Systems Design · Community Operations
 
-As Administrative Lead at MindRise Hub, I developed an internal operating system for the organization.
+As Chief Operating Officer (COO) at MindRise Hub, I lead operations and developed an internal operating system for the organization.
 
 It brings together:
 
 **Messaging · Queries · Meetings · Work Assignment · Issue Resolution · Progress Tracking**
 
-I initially joined as an Organising Lead and later moved into the Administrative Lead role, taking greater responsibility for the systems and processes that keep the hub functioning.
+I initially joined as an Organising Lead, progressed to Administrative Lead, and now serve as COO, with responsibility for the systems and processes that keep the hub functioning.
 
 [Visit MindRise Hub](https://www.instagram.com/_mindrise_hub_/)
 
@@ -142,7 +142,7 @@ I initially joined as an Organising Lead and later moved into the Administrative
 
 My work at MindRise combines community operations, communication, event organization, and **teen guidance**.
 
-**Administrative Lead · Former Organising Lead**
+**Chief Operating Officer (COO) · Former Administrative Lead & Organising Lead**
 
 I have also served as the **primary speaker for four events**:
 
@@ -476,6 +476,9 @@ https://www.linkedin.com/in/dhansika-r-cs
 
 **Email**
 [dhansika.r.cs@gmail.com](mailto:dhansika.r.cs@gmail.com)
+
+**ORCID**
+https://orcid.org/0009-0005-5894-4578
 
 **Medium**
 https://medium.com/@dhansika.r.cs
